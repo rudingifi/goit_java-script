@@ -166,3 +166,72 @@ console.log(findFriendByName(friends, 'Poly'));
 console.log(findFriendByName(friends, 'Chelsy'));
 
 
+// Об’єкт car
+// const car = {
+// make: 'Toyota',
+// model: 'Camry',
+// year: 2020,
+// features: ['power windows', 'rear camera', 'navigation'],
+// safety: {
+// airbags: true,
+// antilock_brakes: true,
+// stability_control: true
+// }
+// }
+
+// const {safety: {airbags, antilock_brakes, stability_control}} = car;
+
+// console.log(airbags, antilock_brakes, stability_control);
+
+
+
+const movie = {
+title: 'The Shawshank Redemption',
+director: {
+name: 'Frank Darabont',
+nationality: 'American'
+},
+actors: ['Tim Robbins', 'Morgan Freeman'],
+release_year: 1994,
+ratings: {
+imdb: 9.3,
+rotten_tomatoes: 90
+}
+}
+
+const {title, director: {name, nationality}, actors: [Tim, Morgan], release_year, ratings: {imdb, rotten_tomatoes}} = movie;
+
+console.log(title, name, nationality, Tim, Morgan, release_year, imdb, rotten_tomatoes);
+
+
+
+// Напишіть функцію, яка отримує масив об'єктів з інформацією про товари (назва, ціна, кількість) та використовує деструктуризацію для обчислення загальної вартості товарів.
+
+
+
+
+
+
+const items = [
+{ name: 'Футболка', price: 250, quantity: 2 },
+{ name: 'Джинси', price: 800, quantity: 1 },
+{ name: 'Кросівки', price: 1200, quantity: 1 }
+];
+
+function calculateTotalCost(items) {
+    // console.log(items);
+    let total = 0;
+
+    for(const {price, quantity} of items){
+        // console.log(price, quantity);
+        total += price * quantity;
+        
+        
+    }
+    return `загальна вартість товарів ${total}`
+}
+
+
+
+console.log(calculateTotalCost(items)); // 250 * 2 + 800 * 1 + 1200 * 1 = 2500
+

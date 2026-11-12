@@ -146,6 +146,6 @@ function calculateTotalPrice(allProducts, productName) {
     return 0;
 }
 
-console.log(calculateTotalPrice(products, "mango"));  // 600
-console.log(calculateTotalPrice(products, "potato")); // 200
-console.log(calculateTotalPrice(products, "apple"));  // 0
+console.log(calculateTotalPrice(products, "mango"));  
+console.log(calculateTotalPrice(products, "potato")); 
+console.log(calculateTotalPrice(products, "apple"));
