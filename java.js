@@ -235,3 +235,21 @@ function calculateTotalCost(items) {
 
 console.log(calculateTotalCost(items)); // 250 * 2 + 800 * 1 + 1200 * 1 = 2500
 
+// concept 14
+
+// 2. Напишіть функцію, яка отримує масив об'єктів і повертає масив імен з тих об'єктів, які мають вік більше 18 років.
+const people = [
+  { name: 'John', age: 32, occupation: 'programmer' },
+  { name: 'Jane', age: 26, occupation: 'teacher' },
+  { name: 'Mike', age: 42, occupation: 'engineer' },
+  { name: 'Emily', age: 17, occupation: 'designer' }
+];
+
+function agechek(array){
+    // console.log(array);
+    
+    const arr = array.filter(({age})=>age > 18).map(({name}) => name)
+    return arr
+}
+
+console.log(agechek(people));
